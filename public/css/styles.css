@@ -1,0 +1,295 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+}
+a {
+    color: white;
+    text-decoration: none;
+}
+
+.title {
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+}
+
+.link {
+    color: black;
+    text-decoration: none;
+}
+
+.form-label {
+    font-weight: bold;
+}
+/* Navbar */
+.navbar-brand {
+    text-align: center;
+    font-family:  'Courier New', Courier, monospace;
+}
+
+.search-bar {
+    width: 40%;
+}
+
+.search-bar input {
+    border-radius: 20px;
+}
+
+.search-bar button {
+    border-radius: 100%;
+}
+
+.navbar-nav .nav-link {
+    font-weight: 500;
+    margin-right: 10px;
+}
+
+.nav-profile-img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.nav-link.dropdown-toggle::after {
+    display: none;
+}
+
+/* Navbar Categories Dropdown */
+.categories-container {
+    display: block;
+    position: absolute;
+    left: 0;
+    top: 100%;
+    padding: 1rem;
+    height: 300px;
+    width: 300px;
+    background-color: #fff; 
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+    z-index: 1000;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.nav-item.dropdown:hover > .categories-container {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Categories */
+.categories-main {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    width: 300px;
+}
+
+/* Subcategories */
+.subcategories-container {
+    display: none;
+    position: absolute;
+    top: 0;
+    left: 99.9%;
+    width: 300px;
+    height: 300px;
+    padding: 1rem;
+    background-color: #fff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    z-index: 1001;
+}
+
+.dropdown-submenu:hover > .subcategories-container {
+    display: block;
+}
+
+.topic-container {
+    display: none;
+    position: absolute;
+    top: 0;
+    left: 99.5%;
+    width: 250px;
+    height: 300px;
+    padding: 1rem;
+    background-color: #fff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    z-index: 1001;
+}
+
+.dropdown-menu:hover > .topic-container {
+    display: block;
+}
+
+.dropdown-item {
+    display: block;
+    padding: 0.5rem 1rem;
+    color: #6c757d;
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+.dropdown-item:hover {
+    color: #0d6efd;
+    background-color: transparent;
+}
+
+/* footer */
+footer {
+    color: white;
+
+}
+
+/* Card */
+.hero-section {
+    background: no-repeat center center/cover;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease-in-out;
+}
+/* Sign up */
+.signup-container {
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+.form-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+.form-control, .form-select {
+    margin-bottom: 15px;
+    border-radius: 0;
+    padding: 10px;
+    border-color: #000;
+}
+.btn-purple {
+    background-color: #6f42c1;
+    color: white;
+    border: none;
+    width: 100%;
+}
+.btn-purple:hover {
+    background-color: #5a3698;
+    color: white;
+}
+.terms-text {
+    font-size: 0.9rem;
+    color: #6c757d;
+}
+.login-link {
+    font-size: 0.9rem;
+    text-align: center;
+    margin-top: 15px;
+}
+.login-link a {
+    color: #6f42c1;
+    text-decoration: none;
+}
+.login-link a:hover {
+    text-decoration: underline;
+}
+
+/* side bar profile user */
+.sidebar {
+    height: 100vh;
+    position: sticky;
+    top: 0;
+    background-color: #343a40;
+
+}
+
+.sidebar a {
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    display: block;
+    width: 100%;
+    border: none;
+    text-align: left;
+}
+
+.sidebar a:hover {
+    background-color: #E5E6E4;
+    color: black;
+}
+
+.sidebar a:active {
+    color: white;
+}
+
+.sidebar .nav-link {
+    color: white;
+}
+
+.sidebar .active {
+    color: black;
+    background-color: #E5E6E4;
+    width: 100%; /* Ensure active state covers full width */
+}
+
+.profile-img {
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.preview-img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+}
+
+.courseImg-preview {
+    width: 300px;
+    height: 130px;
+    object-fit: cover;
+}
+
+.content {
+    padding: 20px;
+}
+/* trix editor */
+.trix-button--icon-strike,
+.trix-button--icon-link { display:none; }
+
+/* Instructor show */
+
+.social-links a {
+    color: black;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+/* Mylearning Side Bar */
+.sidebar-mylearning {
+    height: 100vh;
+    overflow-y: auto;
+    border-right: 1px solid #dee2e6;
+    background-color: #ffffff;
+  }
+  .video-player {
+    height: calc(100vh - 56px);
+    background-color: #000;
+  }
+  .sidebar-mylearning .list-group-item {
+    cursor: pointer;
+  }
+  .sidebar-mylearning .list-group-item.active {
+    background-color: #0d6efd;
+    color: white;
+  }
+.total-enrollments {
+    cursor: pointer;
+}
+.total-revenue {
+    cursor: pointer;
+}
